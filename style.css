@@ -1,0 +1,1031 @@
+* {
+  padding: 0px;
+  margin: 0px;
+  box-sizing: border-box;
+  
+}
+
+:root {
+  /* الألوان الأساسية */
+  --color-primary: #007bff;
+  --color-secondary: #1e2a38;
+  --color-success: #28a745;
+  --color-danger: #dc3545;
+  --color-warning: #ffc107;
+  --color-info: #17a2b8;
+  --color-light: #f8f9fa;
+  --color-dark: #222;
+  --color-gold: #D6B320;
+  
+  /* الألوان الخاصة بالنص والخلفية */
+  --text-color: #212529;
+  --bg-color: #ffffff;
+  
+  /* الخطوط */
+  --font-family: "Cairo", sans-serif;
+  --font-size-base: 16px;
+  
+  /* المسافات */
+  --spacing-sm: 0.5rem;
+  --spacing-md: 1rem;
+  --spacing-lg: 2rem;
+  
+  /* الحواف */
+  --border-radius: 8px;
+}
+
+body {
+  
+  color: var(--bg-color);
+  font-family: 'Cairo', sans-serif;
+  list-style: none;
+  
+}
+
+.New {
+  width: 100%;
+  background: #111;
+  border: 1px solid #000;
+  margin: 13px auto;
+  margin-bottom: 0px;
+  font-size: 18px;
+  z-index: 9999;
+}
+
+
+nav {
+  background: #0f172a;
+  color: #fff;
+  padding: 12px 20px;
+  
+}
+
+.navbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  max-width: 1200px;
+  margin: auto;
+  flex-direction: row-reverse;
+  
+}
+
+.logo {
+  
+  font-weight: bold;
+}
+
+.nav-links {
+  
+  display: flex;
+  align-items: center;
+  list-style: none;
+  gap: 20px;
+  
+  padding: 5px;
+  
+}
+
+.nav-links a {
+  color: #fff;
+  text-decoration: none;
+  font-size: 17px;
+  transition: color 0.3s;
+  
+}
+
+.nav-links a:hover {
+  color: #38bdf8;
+}
+
+.social {
+  
+  display: flex;
+  
+  gap: 12px;
+  padding: 8px;
+  
+  
+}
+
+.social a {
+  color: #fff;
+  font-size: 23px;
+  transition: color 0.3s;
+  
+}
+
+.social a:hover {
+  color: #38bdf8;
+}
+
+.soc-botm-ial {
+  margin-bottom: 30px;
+}
+
+.menu-btn {
+  display: none;
+  font-size: 22px;
+  cursor: pointer;
+ 
+  
+}
+
+/*---نهاية الناف بار-----*/
+
+.container {
+  width: 95%;
+  height: auto;
+  margin: 0px auto;
+  text-align: center;
+  
+}
+
+.sek-1,.sek-2,.sek-3,.sek-4,.sek-5,.sek-6,.sek-7 {
+  
+  margin-top: 16px;
+  box-shadow: 3px 3px 20px #111;
+  overflow: hidden;
+  margin-left: 5px;
+  margin-right: 5px;
+}
+  
+
+
+.box-a {
+  width: 100%;
+  height: auto;
+  background: var(--color-primary);
+  box-shadow: 1px 2px 5px #000;
+  margin: -5px auto;
+  text-align: center;
+  padding-bottom: 10px;
+  
+  
+}
+
+.box-p {
+  width: 100%;
+  height: 45vh;
+  background: var(--color-primary);
+  margin: 6px;
+  padding: 5px;
+  display: flex;
+  flex-direction: row-reverse;
+  flex-wrap: wrap;
+  overflow: hidden;
+  border-radius: 0px 0px 30px 30px;
+  box-shadow: 1px 2px 5px #000;
+  
+  
+}
+
+.sheld-p {
+  width: 100%;
+  height: 40vh;
+  display: flex;
+  justify-content: center;
+  animation: bas infinite 3s;
+  
+  
+}
+
+.sheld-c,
+.box-sh,
+.box-shar,
+.sarcat,
+.company-card {
+  width: 100%;
+  color: #000;
+  overflow-y: scroll;
+  background: #1e2a38;
+  margin: 0px auto;
+  
+  box-shadow: 1px 2px 5px #000;
+  padding: 0px;
+ 
+  
+}
+
+.sheld-c {
+  padding-bottom: 40px;
+  
+  
+}
+
+.box-sh {
+  background: var(--color-primary);
+  padding: 20px;
+  margin-top: 0px;
+  
+  
+}
+
+.box-shar,.compa {
+ 
+
+}
+
+
+/*----صورت ممدوه وتعريف عنه----*/
+
+.box-p {
+  width: 100%;
+  height: auto;
+  border-radius: 0px;
+  display: flex;
+  flex-wrap: nowrap;
+  
+}
+
+.bac-1 {
+  width: 50%;
+  padding: 10px;
+  border: 2px solid gold;
+  margin: 10px;
+  border-radius: 30px 0px;
+  
+}
+
+.img-mmdoh img {
+  
+  width: 410px;
+  background: orange;
+  border-radius: 20px 140px;
+  
+}
+
+#img-mmdoh {
+  width: 310px;
+  
+  
+  
+}
+
+header {
+  background-color: #1e2a38;
+  color: gold;
+  text-align: center;
+  padding: 30px;
+}
+
+header h1 {
+  margin-bottom: 10px;
+  font-size: 24px;
+}
+
+.hed-h {
+  font-size: 26px;
+  background-color: #1e2a38;
+  color: gold;
+  text-align: center;
+  margin: 10px auto;
+  padding: 19px;
+  animation: myAnimation infinite 1s;
+  
+}
+
+.countdown-cloc {
+  position: absolute;
+  top: 10px;
+  left: 150px;
+  font-size: 26px;
+  background-color: #1e2a38;
+  color: gold;
+  text-align: center;
+  width: fit-content;
+  padding: 5px;
+  animation: myAnimation infinite 1s;
+  border-radius: 20px;
+}
+
+
+.head-p {
+  display: inline-block;
+  width: 100%;
+  padding: 7px;
+  
+  background-image: linear-gradient(to right, #222, #007bff);
+  
+  
+}
+
+.str {
+  margin: 6px auto;
+  font-size: 30px;
+  font-weight: 900;
+  color: var(--color-gold);
+  border-bottom: 2px solid gold;
+  width: 50%;
+  border-radius: 90%;
+}
+
+.h-1-hd h1{
+  color: gold;
+font-size: 36px;
+text-shadow: 10px 0px 30px #fff;
+border-bottom: 2px solid gold;
+width: 50%;
+border-radius: 90%;
+margin: 2px auto;
+}
+
+
+
+h2 {
+  width: 100%;
+  padding: 20px;
+  margin: 0px auto;
+  background: var(--color-danger);
+  border-radius: 10px;
+  color: #fff;
+  border-radius: 0px 0px 420px 450px;
+}
+/*==المشاركين في التحدي بداية===*/
+
+.box-msh {
+  width: 100%;
+  display: flex;
+  flex-wrap: wrap;
+  
+}
+
+.im-g {
+  
+  padding: 0px;
+  margin: 6px;
+  border: 2px solid goldenrod;
+  border-radius: 15px;
+}
+
+
+.box-msh img {
+  width: 200px;
+height: 200px;
+  border-radius: 50%;
+  background: #fff;
+  border: 1px solid goldim-g;
+  margin: 5px;
+  
+  
+}
+
+/*==المشاركين في التحدي نهاية===*/
+
+/*==الشركات التى نعمل لديها===*/
+
+.sarcat {
+  width: 100%;
+  height: auto;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  margin: 0px auto;
+  padding: 0px;
+  
+}
+
+
+
+
+
+/*==-نهايه- الشركات التى نعمل لديها===*/
+
+
+
+
+
+.box-tex-1 {
+  padding: 20px 0px;
+  height: auto;
+  margin: 10px auto;
+  color: #fff;
+  
+  
+}
+
+.text {}
+
+strong {
+  padding-top: 30px;
+  color: var(--color-gold);
+  font-size: 20px;
+  
+}
+
+p {
+  color: #fff;
+  padding-top: 0px;
+}
+
+summary {
+  font-size: 22px;
+  text-align: right;
+  color: #fff;
+}
+
+details {
+  padding: 0px 12px;
+  border: 1px solid gold;
+  width: 90%;
+  margin: 20px;
+  animation: myAnimation infinite 4s;
+}
+
+p::before {
+  content: "🦸";
+  position: absolute;
+  font-size: 80px;
+  top: 120px;
+  left: 0px;
+  animation: bas infinite 2s;
+}
+
+.img-mm {
+  position: relative;
+  top: -26px;
+  width: 250px;
+  height: 307px;
+  transform: scaleX(-1);
+  
+  
+  
+}
+
+.hedar-a ul {
+  width: 100%;
+  height: 105px;
+  padding: 8px 20px;
+  background: var(--color-info);
+  margin: 0px auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-direction: row-reverse;
+  border-radius: 1% 0% 20% 180%;
+  box-shadow: 1px 2px 5px #000;
+}
+
+.logo {
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  box-shadow: 1px 2px 5px #000;
+  
+  
+}
+
+span {
+  color: var(--color-gold);
+  text-shadow: 1px 2px 5px #000;
+}
+
+.vid iframe {
+  width: 355px;
+  height: 250px;
+  border: 2px solid var(--color-warning);
+  border-radius: 0px;
+  box-shadow: 1px 2px 5px #000;
+  margin: 30px auto;
+}
+
+.btn-top {
+  width: 90%;
+  display: flex;
+  justify-content: space-evenly;
+  flex-direction: row-reverse;
+  text-align: center;
+  padding: 10px;
+  
+  background-image: linear-gradient(to right,var(--color-danger), #007bff);
+  
+  color: white;
+  text-decoration: none;
+  border-radius: 10px;
+  font-size: 21px;
+  font-weight: 400;
+  margin: 7px auto;
+  border: 2px solid #fff;
+  
+}
+
+.btn-top:hover {
+  background: var(--color-gold);
+  transform: scale(1.1);
+}
+
+.btn {
+  width: 80%;
+  display: block;
+  text-align: center;
+  padding: 8px;
+  background-color: var(--color-primary);
+  color: white;
+  text-decoration: none;
+  border-radius: 5px;
+  font-size: 22px;
+  font-weight: 400;
+  margin: 20px auto;
+}
+
+.btn:hover {
+  background: var(--color-gold);
+  transform: scale(1.1);
+}
+
+footer {
+  text-align: center;
+  padding: 10px;
+  background-color: #1e2a38;
+  color: white;
+  
+  
+}
+
+.fot-a .social {
+  width: fit-content;
+  display: flex;
+  justify-content: center;
+  margin: 8px auto;
+  padding: 8px;
+  
+  
+}
+
+
+
+.u-p {
+  
+  width: 40px;
+  height: 40px;
+  background: var(--color-light);
+  border-radius: 50%;
+  color: #fff;
+  margin: 2px auto;
+  animation: bas infinite 3s;
+  font-size: 26px;
+  overflow: hidden;
+  border: 2px solid gold;
+  
+  
+}
+
+.botm-p- {
+  font-size: 10px;
+  margin: 6px;
+}
+
+
+@keyframes myAnimation {
+  from {
+    box-shadow: 30px 6px 30px red;
+  }
+  
+  to {
+    box-shadow: 0px 4px 30px goldenrod;
+  }
+  
+  from {
+    box-shadow: 0px 0px 30px red;
+  }
+  
+  to {
+    box-shadow: 0px 5px 0px red;
+  }
+}
+
+/*
+@keyframes bas {
+  
+  0% {
+    transform: translate(0px, 0px);
+  }
+  
+  20% {
+    transform: translate(0px 3px);
+  }
+  
+  40% {
+    transform: translate(0px, 8px);
+  }
+  
+  60% {
+    transform: translate (0px, 10px);
+  }
+  
+  100% {
+    transform: translate (0px, 0px);
+  }
+}
+
+*/
+/* الشاشة»»»»»»»-----*/
+
+/* من هنا تبدء الميديا */
+/* اللابتوبات (شاشات متوسطة) */
+
+@media (min-width: 769px) and (max-width: 1024px) {
+  
+  
+  
+  body {
+    font-size: 28px;
+    margin: auto;
+  }
+  
+  .container {
+    width: 95%;
+    height: auto;
+    text-align: center;
+    
+  }
+
+  
+  
+  
+  .menu-btn {
+    opacity: 0%;
+    font-size: 40px;
+    
+  }
+  
+  nav {
+    padding: 20px;
+    display: flex;
+    justify-content: space-between;
+  }
+  
+  .nav-links a {
+    font-size: 26px;
+  }
+  
+  
+  /*
+.social,a::before{
+  position: relative;
+font-size: 20px;
+top: 110px ;
+right: -80%;
+}
+*/
+  
+  .logo {
+    width: 60px;
+    height: 60px;
+    
+    
+    
+  }
+  
+  p::before {
+    content: "🦸";
+    position: absolute;
+    font-size: 120px;
+    top: 160px;
+    left: 40px;
+    animation: bas infinite 2s;
+  }
+  
+  .social a i{
+    display: none;
+  }
+  
+  .btn-top {
+    padding: 30px;
+    font-size: 26px;
+    
+  }
+  
+  
+  .countdown-cloc {
+    position: absolute;
+    top: 135px;
+    left: 170px;
+    
+  }
+  
+  
+  .vid iframe {
+    width: 90%;
+    height: 500px;
+    
+  }
+  
+  .sarcat {}
+  
+  .head-p {
+   
+    
+  }
+  h1 {
+    
+  }
+
+.h-1-hd h1 {
+  font-size: 20px;
+  width: fit-content;
+}
+
+  .company-card {
+    padding: 5px;
+    box-shadow: 6px 2px 10px #000;
+   
+  }
+  
+  .countdown-cloc {
+    left: 50px;
+  }
+  
+  .compa {
+    width: 100%;
+    height: auto;
+    background: var();
+    display: flex;
+    justify-content: center;
+
+    flex-wrap: wrap;
+  position: relative;
+  right: 4px;
+  
+   
+  }
+  
+  .cart-tx {
+    
+    
+  }
+  
+  
+  
+  .sh-compa {
+    
+    width: 450px;
+    display: flex;
+    padding: 5px;
+text-align: center;
+   
+   
+  }
+  .box-tex-1 {
+    width: 100%;
+    margin: 0px auto;
+    text-align: center;
+    
+  }
+ 
+  .box-msh img {
+ 
+ border: 5px solid red;
+}
+.box-p {
+  display: flex;
+  flex-wrap: wrap;
+  
+}
+ 
+.tx-mg{
+  width: 100%;
+  display: flex;
+  flex-wrap: nowrap;
+  flex-direction: row-reverse;
+  margin-bottom: 10px;
+}
+ 
+ 
+  
+  .sheld-c {}
+  
+  
+  
+  #img-mmdoh {
+    width: 310px;
+    
+    transform: scaleX(-1);
+  }
+  
+  /*
+  .img-mm {
+    
+    width: 670px;
+    height: 46vh;
+    margin: auto;
+    position: absolute;
+    left: 8%;
+    border-radius: 40% 20% 10% 9%;
+    
+  }
+  
+  */
+  /*------بداية صور المشاركين-----*/
+  .box-shar {
+    width: 100%;
+    height: auto;
+   
+  }
+  
+  
+  
+  footer{
+    width: 100%;
+    height: auto;
+    padding: 40px;
+  }
+  
+  .soc-botm-ial i{
+    font-size: 56px;
+    margin: 5px;
+    color: #fff;
+  }
+  
+  .botm--p- {
+    font-size: 26px;
+  }
+  
+  /*--------نهاية صور المشاركين-------*/
+}
+
+
+/* استجابة الشاشات الصغيرة */
+@media (max-width: 768px) {
+  .nav-links {
+    position: absolute;
+    top: 76px;
+    right: 0;
+    background: #111;
+    width: 100%;
+    margin: auto;
+    flex-direction: column;
+    align-items: center;
+    display: none;
+    padding: 15px 0;
+    z-index: 9999;
+  }
+  
+  .nav-links.active {
+    display: flex;
+  }
+  
+  .social {
+    margin: 10px;
+    
+    
+  }
+  
+  .menu-btn {
+    display: block;
+    font-size: 40px;
+    
+  }
+  
+  .box-p {
+    width: 100%;
+    height: auto;
+    
+    display: flex;
+    flex-wrap: wrap;
+    border-radius: 0px;
+    margin: 0px;
+  }
+  
+  .bac-1 {
+    width: 100%;
+    padding: 20px;
+    
+    margin: 5px auto;
+    
+  }
+  
+  .img-mmdoh img {
+    
+    width: 410px;
+    background: orange;
+    border-radius: 20px 140px;
+    
+  }
+  
+  #img-mmdoh {
+    width: 310px;
+    
+    
+  }
+  
+.h-1-hd h1 {
+  font-size: 20px;
+  width: 70%;
+}
+
+/*==المشاركين في التحدي بداية===*/
+.box-msh {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  margin: 2px auto;
+  
+}
+
+.im-g {
+  padding: 6px;
+}
+
+.box-msh img {
+  width: 60px;
+  height: 60px;
+  
+  
+}
+
+
+
+
+/*==المشاركين في التحدي نهاية===*/
+
+
+
+/*==الشركات التى نعمل لديها===*/
+ .sh-compa {
+   
+   width: 450px;
+   display: flex;
+   transform: translateX(43px);
+   padding: 5px;
+   margin-bottom: 4px;
+   
+  
+   
+ }
+ .box-tex-1 {
+  
+ }
+ 
+.box-shar,.compa {
+  margin-top: -4px;
+margin-bottom: 10px;
+}
+/*==-نهايه- الشركات التى نعمل لديها===*/
+
+.sarcat {}
+
+.fot-a {}
+
+.fab {
+  font-size: 25px;
+  color: #fff;
+  
+}
+
+}
+
+/*-- «««« اكواد الميتا ومقسات نهاية الشاشة»»»»»»»-----*/
+
+
+
+/* الجوالات (شاشات صغيرة جداً) *
+
+@media (max-width: 480px) {
+body {
+background-color: #333;
+font-size: 14px;
+}
+
+.container {
+padding: 10px;
+}
+}
+
+
+
+
+/* التابلت (بين الجوال واللابتوب الصغير) */
+
+/*
+@media (min-width: 481px) and (max-width: 768px) {
+body {
+background-color: #e8f;
+font-size: 16px;
+}
+
+.container {
+padding: 20px;
+}
+}
+
+
+
+
+
+/* الشاشات الكبيرة (ديسكتوب وما فوق) */
+
+/*
+@media (min-width: 1025px) {
+body {
+background-color: #f0f0f0;
+font-size: 20px;
+}
+*/
+
+
+
+/* إعدادات عامة */
+
+/* شريط التنقل */
